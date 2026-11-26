@@ -1,0 +1,27 @@
+.hero { background: #8fd9ec; padding: 160px 0 100px; }
+.swatch { height: 160px; }
+.card:hover { transform: translateY(-6px); transition: 0.3s; }
+html { scroll-behavior: smooth; }
+.slide-box { height: 260px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 2.5rem; font-weight: 700; }
+section { scroll-margin-top: 70px; }
+
+.slide-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 350px;
+    padding: 35px;
+}
+
+.slide-text {
+    width: 60%;
+    color: white;
+    text-align: center;
+}
+
+.slide-box img {
+    width: 30%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
